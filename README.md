@@ -1,5 +1,3 @@
-# Nama file: README.md
-
 # 🐍 Python File Converter
 
 A simple, command-line based file converter script built with Python. This tool can handle common file conversions for images, documents, and videos.
