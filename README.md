@@ -15,8 +15,7 @@ A simple, command-line based file converter script built with Python. This tool 
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/NAMA_USER_ANDA/python-file-converter.git](https://github.com/NAMA_USER_ANDA/python-file-converter.git)
-    cd python-file-converter
+    [https://github.com/ZeroFound/python_konverter.git)
     ```
 
 2.  **Install the required libraries:**
